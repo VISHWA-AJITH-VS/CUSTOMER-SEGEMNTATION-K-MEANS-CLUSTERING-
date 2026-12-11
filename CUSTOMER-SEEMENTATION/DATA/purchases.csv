@@ -1,0 +1,2 @@
+purchase_id,date,customer_id,cooking_groceries,non_cooking_groceries,vegetables,fruits,dairy,snacks_beverages,household_items,personal_care,total,payment_method
+P000001,2026-12-11,CUST0001,250,200,200,150,300,200,200,200,1700,UPI
