@@ -7,7 +7,7 @@ from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
 from sklearn.preprocessing import StandardScaler
 
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "DATA")
 SEED = os.path.join(DATA_DIR, "seed_customers.csv")
 CUSTOMERS = os.path.join(DATA_DIR, "customers.csv")
 PURCHASES = os.path.join(DATA_DIR, "purchases.csv")
